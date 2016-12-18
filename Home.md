@@ -58,4 +58,11 @@ Y ahora en la clase de control donde recogemos los datos de la vista llamamos el
 
 ![](https://github.com/hrjaramillo1/clienteholamundoWS/blob/a06d79f4d6834ec15b6b938cdde38397e2579e45/Captura%20de%20pantalla%20(85).png)
 
+Con la ejecución de la aplicación se puede observar los valores que envía el cliente encriptados y los valores que recibe el servicio y desencripta 
+
+![](https://github.com/hrjaramillo1/clienteholamundoWS/blob/50b6820d978ec1d84102889d2dc5a450d4cdd188/Captura%20de%20pantalla%20(86).png)
+
+También para cerrar sesión se puede observar el botón con el cual se cierra la sesión
+
+![](https://github.com/hrjaramillo1/clienteholamundoWS/blob/50b6820d978ec1d84102889d2dc5a450d4cdd188/Captura%20de%20pantalla%20(87).png)
 
