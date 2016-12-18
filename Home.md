@@ -40,4 +40,22 @@ Para la encriptación es necesario agregar la libreria commons-codec ya sea en e
 
 ![](https://github.com/hrjaramillo1/holamundoWS/blob/f0d7da27c350a3794d433de386019ced04cb8fbf/Captura%20de%20pantalla%20(81).png)
 
-Una vez agregada la libreria podemos hacer uso para la encripcacion ahora crearemos una clase de desencriptación en el servicio
+Una vez agregada la librería podemos hacer uso para la encripcación.
+
+Ahora crearemos una clase de desencriptación en el servicio y agregamos un método en el cual va a contener los elementos necesario la desencriptación
+
+![](https://github.com/hrjaramillo1/holamundoWS/blob/f0d7da27c350a3794d433de386019ced04cb8fbf/Captura%20de%20pantalla%20(82).png)
+
+Ahora en la clase del servicio donde tenemos el método de servicio que va a recibir los valores que envía el cliente y llamamos al método desencriptación y le envías la palabra a descenriptar.
+
+![](https://github.com/hrjaramillo1/holamundoWS/blob/f0d7da27c350a3794d433de386019ced04cb8fbf/Captura%20de%20pantalla%20(83).png)
+
+Ahora en el cliente creamos la clase encriptar y creamos un método donde va a contener el código necesario para la encriptación.
+
+![](https://github.com/hrjaramillo1/clienteholamundoWS/blob/a06d79f4d6834ec15b6b938cdde38397e2579e45/Captura%20de%20pantalla%20(84).png)
+
+Y ahora en la clase de control donde recogemos los datos de la vista llamamos el método para encriptar.
+
+![](https://github.com/hrjaramillo1/clienteholamundoWS/blob/a06d79f4d6834ec15b6b938cdde38397e2579e45/Captura%20de%20pantalla%20(85).png)
+
+
