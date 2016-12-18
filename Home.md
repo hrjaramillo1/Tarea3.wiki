@@ -34,3 +34,10 @@ Y en la parte de la vista de cliente se aumenta un botón de Cerrado de sesión
 
 ![](https://github.com/hrjaramillo1/clienteholamundoWS/blob/95c87964e6cec747ec1d4808fa9d980df0e7e2b1/Captura%20de%20pantalla%20(80).png)
 
+# Encriptación
+
+Para la encriptación es necesario agregar la libreria commons-codec ya sea en el cliente como en el servicio
+
+![](https://github.com/hrjaramillo1/holamundoWS/blob/f0d7da27c350a3794d433de386019ced04cb8fbf/Captura%20de%20pantalla%20(81).png)
+
+Una vez agregada la libreria podemos hacer uso para la encripcacion ahora crearemos una clase de desencriptación en el servicio
